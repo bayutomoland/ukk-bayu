@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131400057378",
+    "project_id": "ukkbayu-b18e2",
+    "storage_bucket": "ukkbayu-b18e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131400057378:android:1b521601b78ddb4ef3007b",
+        "android_client_info": {
+          "package_name": "com.example.ukkanyar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC16Ylc2pxz4YBSPe0a48KuSg1PIonEqoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
